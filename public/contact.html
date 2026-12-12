@@ -43,6 +43,15 @@
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
 
+          <!-- Spam honeypot: hidden from people, bots fill it in. Leave it empty. -->
+          <div class="form-trap" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- Spam timing check: the server fills in when this page was loaded. -->
+          <input type="hidden" name="formLoadedAt" value="{{FORM_LOADED_AT}}">
+
           <button class="btn" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>

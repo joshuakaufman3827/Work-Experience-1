@@ -670,6 +670,15 @@ img {
   resize: vertical;
 }
 
+/* Honeypot field: moved off-screen so people never see it, but bots still fill it in */
+.form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .form-status {
   margin-top: 16px;
   font-weight: 700;
